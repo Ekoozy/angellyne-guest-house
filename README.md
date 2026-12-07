@@ -8,6 +8,7 @@ Official multi-page website for Angellyne Guest House (Uyo & Abak branches), sho
 * HTML5
 * CSS3
 * JavaScript
+* PHP
 
 ## Key Features
 * Responsive layout optimized for mobile and desktop devices
